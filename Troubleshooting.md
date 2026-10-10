@@ -20,7 +20,7 @@ yt-dlp cannot read the cookies of Chromium browsers on Windows, and there is no 
 <details>
 <summary><b>macOS: my browsers say "no access"</b></summary>
 
-macOS 27 walls off browser data from other apps. Give MyTube **Full Disk Access**, and add it again after every update. Steps: [YouTube sign-in → Full Disk Access](YouTube-Sign-In#macos-full-disk-access).
+macOS 27 walls off browser data from other apps. Give MyTube **Full Disk Access**, and add it again after every update. Steps: [Platform notes → macOS 27](Platform-Notes#macos-27-and-browser-cookies).
 </details>
 
 <details>

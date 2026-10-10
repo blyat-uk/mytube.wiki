@@ -7,6 +7,7 @@
 | Page | What it covers |
 |---|---|
 | 🚀 **[Getting started](Getting-Started)** | Install, first launch, adding your channels |
+| 💻 **[Platform notes](Platform-Notes)** | What differs on Windows, macOS and Linux, mostly on the first open |
 | 📺 **[Using MyTube](Using-MyTube)** | The feed, filters, search, series, downloads, auto-download, members-only videos |
 | 🔑 **[YouTube sign-in](YouTube-Sign-In)** | Browser cookies or a cookies file, and why you want one |
 | 🔒 **[Cloud sync](Cloud-Sync)** | Keep your computers in step, end-to-end encrypted, no account |

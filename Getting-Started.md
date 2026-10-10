@@ -17,8 +17,9 @@ Every release ships a `SHA256SUMS.txt` to check the files against.
 > [!IMPORTANT]
 > MyTube is not code-signed, so the first open needs one extra click:
 > - **Windows:** SmartScreen may ask you to confirm: **More info → Run anyway**.
-> - **macOS:** after copying it to Applications, right-click → **Open**, or allow it under System Settings → Privacy & Security, or run `xattr -dr com.apple.quarantine /Applications/mytube.app`.
-> - **Linux:** the `.deb` and `.rpm` pull in WebKitGTK 4.1 themselves. If the AppImage does not start, install your distribution's FUSE 2 package (`libfuse2` / `fuse2`) or run it with `--appimage-extract-and-run`.
+> - **macOS:** after copying it to Applications, right-click → **Open**.
+>
+> Everything else that differs per system, including macOS 27's browser access and the Linux AppImage and tray: **[Platform notes](Platform-Notes)**.
 
 ## 2. First launch
 

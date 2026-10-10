@@ -2,6 +2,7 @@
 
 **Get going**
 - [Getting started](Getting-Started)
+- [Platform notes](Platform-Notes)
 - [Using MyTube](Using-MyTube)
 - [YouTube sign-in](YouTube-Sign-In)
 
