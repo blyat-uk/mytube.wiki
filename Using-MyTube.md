@@ -1,0 +1,142 @@
+# Using MyTube
+
+- [The feed](#the-feed)
+- [New videos](#new-videos)
+- [Filters and sorting](#filters-and-sorting)
+- [Search](#search)
+- [Series](#series)
+- [Downloading](#downloading)
+- [Auto-download](#auto-download)
+- [Members-only videos](#members-only-videos)
+- [Tray and window](#tray-and-window)
+- [Keyboard and mouse](#keyboard-and-mouse)
+- [Staying up to date](#staying-up-to-date)
+
+## The feed
+
+**Subscriptions** is every video from the channels you follow, newest first. Each card has one button: **Download**, then **Play** once the file is on disk. Right-click a card for the rest:
+
+| Action | What it does |
+|---|---|
+| Mark as watched / unwatched | Watched videos can be filtered out of the feed |
+| Download (custom)… | Pick the exact video and audio tracks for this one download |
+| Delete downloaded file | Frees the space. The video stays in your feed. |
+| Find siblings | Show every part of the series this video belongs to |
+| Hide from feed | Gone from the feed, kept in the library. **Include hidden** brings it back. |
+| Delete | Only for videos you added by hand. A subscription's video would just come back on the next check, so those are hidden instead. |
+
+**Downloads** lists everything you have downloaded, most recent first, with play, cancel, retry and delete.
+
+## New videos
+
+MyTube checks every channel **every 30 minutes** and when it starts. A toast says how many new videos arrived. Check right now with the refresh button or <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>R</kbd>.
+
+Settings → **New videos**:
+
+| Setting | Default | Notes |
+|---|---|---|
+| Check every | 30 minutes | 1 minute to 24 hours |
+| Also check when MyTube starts | On | Off: the first check waits for the interval |
+| How far back each channel is read | 30 videos | Up to 500. Raising it reads further back into every channel you already follow, once. Lowering it removes nothing. |
+
+> [!NOTE]
+> YouTube's feeds sometimes go down for hours at a time, for everyone. MyTube notices and switches to reading the channel pages instead, so new videos keep arriving.
+
+## Filters and sorting
+
+All in the top row. When the window is narrow they fold into one **Filters** button.
+
+| Filter | Shows |
+|---|---|
+| **Unwatched** | Only what you have not watched |
+| **Downloaded** | Only what is on disk |
+| **Include hidden** | Hidden videos too |
+| **Group siblings** | Each series as one card (on by default) |
+| **Only groups** | Only series, no single videos (while grouped) |
+| **Continue watching** | Series you are partway through (while grouped) |
+
+**Sort:** Newest first, Oldest first, By channel, Longest first, and Most parts first (while grouped).
+
+**Channels:** tick as many as you like, or hover one and click **Only** to see just that channel.
+
+## Search
+
+<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd>. Searches titles and channel names, and every word has to match, in any order.
+
+| Type | Finds |
+|---|---|
+| `minecraft hardcore` | Both words, anywhere, in any order |
+| `minecraft -hardcore` | `minecraft`, but not `hardcore` |
+| `"[4K]"` | That exact text, brackets and all |
+| `(part one\|finale)` | A regular expression (case-insensitive). Anything that is not a valid one is searched as plain text. |
+
+## Series
+
+MyTube spots multi-part uploads (`Part 2`, `Pt.3`, `Ep 4`, `Chapter IV`, `(5)`, `6/8`…) and, with **Group siblings** on, shows each series as **one card**. The card tells you how many parts there are and their total runtime. Click it to open the series. A series you are partway through is framed in **amber**.
+
+When a creator renames a follow-up so the titles no longer match, link the parts yourself:
+
+- <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+click cards to select them, then right-click → **Mark N videos as siblings**, or
+- drag one card onto another.
+
+**Unlink from siblings** in the right-click menu undoes it.
+
+## Downloading
+
+Click **Download** on a card. Five downloads run side by side (Settings → Downloads, 1 to 16). Cancelling also deletes the partial files. A failed download keeps them, so **Retry** carries on where it stopped.
+
+Settings → **Downloads → Quality** sets the default for every download:
+
+| Option | Choices |
+|---|---|
+| Mode | Video, or **Audio only** |
+| Resolution | 360p up to 2160p, or **Best** (the default) |
+| Codec | Any, AV1 (smallest), VP9, H.264 (plays everywhere) |
+| Frame rate | Any, Prefer 60, At most 30 |
+| Container | MKV, MP4 |
+| Audio format | Original (no conversion), M4A, MP3, Opus |
+
+These are preferences, never requirements: a video that does not have what you asked for downloads at the nearest match instead of failing. For full control there is a raw yt-dlp format field.
+
+**Download (custom)…** on a card's right-click menu shows the tracks that one video actually has and downloads exactly the one you pick. Retry repeats that pick.
+
+## Auto-download
+
+Have MyTube download a channel's new videos as they arrive. In the **Add** dialog, under **Subscriptions**, click the auto-download arrow on the channel's row and choose:
+
+- **From now on:** each new upload, from this moment.
+- **Everything so far as well:** also the videos of that channel already in your feed. **Include watched** and **Include hidden** widen it, and a live count shows how many that is.
+
+Each video is auto-downloaded **once**: delete the file and it does not come back. Turning auto-download off is immediate and deletes nothing.
+
+## Members-only videos
+
+YouTube's feeds never list members-only uploads. MyTube reads them from the channel page instead, for channels where you say you are a member.
+
+1. In the **Add** dialog, under **Subscriptions**, click the ☆ on the channel's row. MyTube immediately reads in the channel's members-only videos.
+2. Make sure you are [signed in](YouTube-Sign-In) with the account that has the membership. Listing them needs no sign-in, but downloading does.
+
+Ending a membership? Click the ★ again. Nothing is removed.
+
+## Tray and window
+
+- **Closing the window keeps MyTube running in the tray**, still checking for new videos. **Quit** is in the tray menu.
+- **Left-click** the tray icon to show or hide the window, **right-click** for the menu.
+- While the window is hidden, the icon counts the new videos that arrived.
+
+On Linux the tray needs a StatusNotifierItem host: built into KDE, an extension away on GNOME (AppIndicator). Without one, closing the window quits.
+
+## Keyboard and mouse
+
+| Keys | Does |
+|---|---|
+| <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> | Search |
+| <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>R</kbd> | Check for new videos now |
+| <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>N</kbd> | Add a channel or video |
+| <kbd>Ctrl</kbd>+scroll | Make the cards bigger or smaller (remembered) |
+| <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+click | Select cards to link as a series |
+| <kbd>Esc</kbd> | Leave an open series |
+
+## Staying up to date
+
+MyTube checks GitHub for a new release once a day. When there is one, the version pill next to the logo turns into an **Update** button, the tray menu says so, and Settings → **About** links to the release. MyTube never installs anything itself: download the new release and install it the way you installed this one. Turn the check off in Settings → About.
