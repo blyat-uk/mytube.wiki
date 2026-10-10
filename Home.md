@@ -1,5 +1,3 @@
-# MyTube
-
 **Your feed. Your files.** MyTube follows the YouTube channels you pick, downloads what they post and plays it in your own player. No recommendations, and nothing sent back to YouTube. Windows, macOS and Linux.
 
 **[⬇️ Download the latest release](https://github.com/blyat-uk/mytube/releases/latest)** · [Website](https://mytube.blyat.uk/) · [Report a problem](https://github.com/blyat-uk/mytube/issues)

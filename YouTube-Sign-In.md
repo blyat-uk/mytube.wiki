@@ -1,5 +1,3 @@
-# YouTube sign-in
-
 Members-only and age-restricted videos only download for someone signed in, and YouTube's bot checks go easier on a signed-in download. MyTube has no login of its own: it **borrows the YouTube sign-in from a browser on your computer**, or from a cookies file you export.
 
 > [!NOTE]

@@ -1,5 +1,3 @@
-# Uninstalling
-
 Uninstall MyTube the usual way for your system (Settings → Apps on Windows, drag to the Bin on macOS, your package manager on Linux).
 
 That removes the app but **not your data or the tools it downloaded**. To remove everything, delete these folders as well:

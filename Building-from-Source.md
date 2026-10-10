@@ -1,5 +1,3 @@
-# Building from source
-
 MyTube is [Tauri 2](https://v2.tauri.app/) with a Rust backend and a React 19 + TypeScript frontend.
 
 ## Prerequisites

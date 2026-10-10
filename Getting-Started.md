@@ -1,5 +1,3 @@
-# Getting started
-
 Five minutes from download to a full feed.
 
 ## 1. Install

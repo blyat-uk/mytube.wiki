@@ -1,5 +1,3 @@
-# Using MyTube
-
 - [The feed](#the-feed)
 - [New videos](#new-videos)
 - [Filters and sorting](#filters-and-sorting)

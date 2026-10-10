@@ -1,5 +1,3 @@
-# Cloud sync
-
 Your subscriptions and what you have watched, the same on every computer. **End-to-end encrypted, no account, off until you turn it on.**
 
 > [!TIP]

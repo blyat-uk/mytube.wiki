@@ -1,5 +1,3 @@
-# Troubleshooting
-
 <details>
 <summary><b>Downloads fail with "Sign in to confirm you're not a bot"</b></summary>
 

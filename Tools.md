@@ -1,5 +1,3 @@
-# Tools
-
 MyTube does its YouTube work through three programs it does not ship. It finds them on your system, or fetches them for you.
 
 | Tool | What for |

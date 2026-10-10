@@ -1,5 +1,3 @@
-# Backup & transfer
-
 Write your whole library to one `.zip`, and read it back on this computer or another. Use it for a backup, to set up a new computer, or to move to one that does not use [Cloud sync](Cloud-Sync).
 
 | | Cloud sync | Backup & transfer |

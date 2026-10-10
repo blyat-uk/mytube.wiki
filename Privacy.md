@@ -1,5 +1,3 @@
-# Privacy
-
 MyTube has **no telemetry, no analytics and no crash reporting**. It never writes anything back to YouTube: no watch history, no likes, no subscriptions. Your library lives on your computer.
 
 ## Who MyTube talks to
