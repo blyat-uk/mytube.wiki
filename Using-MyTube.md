@@ -144,6 +144,10 @@ On Linux the tray needs a StatusNotifierItem host: built into KDE, an extension 
 | <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+click | Select cards to link as a series |
 | <kbd>Esc</kbd> | Leave an open series |
 
+## Text size
+
+Settings → **Appearance** → **Text size** makes the text bigger or smaller, from 80% to 200%. Only the text changes: icons, thumbnails and spacing stay as they are, so the window keeps its layout while the words get easier to read. Card titles also follow the card size (<kbd>Ctrl</kbd>+scroll), so the two combine. The size is kept per computer, since a laptop and a big monitor rarely want the same one; it is not part of an export or of sync.
+
 ## Staying up to date
 
-MyTube checks GitHub for a new release once a day. When there is one, the version pill next to the logo turns into an **Update** button, the tray menu says so, and Settings → **About** links to the release. MyTube never installs anything itself: download the new release and install it the way you installed this one. Turn the check off in Settings → About.
+MyTube checks GitHub for a new release once a day. When there is one, a green **↑** appears beside **Settings** (hover it to read *Update available!*), Settings → **About** is marked with the new version, and the tray menu says so. Each of them, and the one-off notice, opens Settings → **About**, which shows the version you have next to the new one and an **Open release page…** button. MyTube never installs anything itself: download the new release and install it the way you installed this one. Turn the check off in Settings → About.

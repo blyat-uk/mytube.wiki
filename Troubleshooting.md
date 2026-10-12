@@ -76,7 +76,7 @@ The installer is not code-signed. Choose **More info → Run anyway**.
 <details>
 <summary><b>How do I update MyTube?</b></summary>
 
-MyTube tells you when a new release is out (the version pill by the logo, the tray menu, Settings → About) but never installs itself. Download the new release and install it over the old one. Your library and settings carry over. On macOS, re-add MyTube to Full Disk Access afterwards if you use it.
+MyTube tells you when a new release is out (a green ↑ beside Settings, the tray menu, Settings → About) but never installs itself. Download the new release and install it over the old one. Your library and settings carry over. On macOS, re-add MyTube to Full Disk Access afterwards if you use it.
 </details>
 
 ## Still stuck?

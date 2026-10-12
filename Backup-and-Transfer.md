@@ -53,7 +53,7 @@ With no terminal attached (a cron job, or `ssh home mytube export` without `-t`)
 | Installed from | Run |
 |---|---|
 | `.deb` / `.rpm` | `mytube` |
-| AppImage | the file itself: `./mytube-v4.2.0-linux-x86_64.AppImage export` |
+| AppImage | the file itself: `./mytube-v4.3.0-linux-x86_64.AppImage export` |
 | macOS `.dmg` | `/Applications/mytube.app/Contents/MacOS/mytube` |
 | Windows | Not available. Use Settings → Backup & transfer. |
 
