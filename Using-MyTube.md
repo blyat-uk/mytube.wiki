@@ -96,7 +96,16 @@ Settings → **Downloads → Quality** sets the default for every download:
 
 These are preferences, never requirements: a video that does not have what you asked for downloads at the nearest match instead of failing. For full control there is a raw yt-dlp format field.
 
-**Download (custom)…** on a card's right-click menu shows the tracks that one video actually has and downloads exactly the one you pick. Retry repeats that pick.
+Settings → **Downloads → Also in the file**, just below Quality:
+
+| Setting | Default | Notes |
+|---|---|---|
+| Include subtitles | Off | Every language the uploader provided, built into the file. YouTube's automatic captions are never added, so most videos have none to add. Needs the **MKV** or **MP4** container: in audio-only mode, or when a raw format picks a single stream, the switch is greyed out. |
+| Include chapters | On | The chapter markers from the video's description, so your player can skip between them. Works with every container and audio format. |
+
+A subtitle that YouTube will not hand over never stops the download: the video arrives without subtitles instead.
+
+**Download (custom)…** on a card's right-click menu shows the tracks that one video actually has and downloads exactly the one you pick, with subtitles and chapters as set in Settings. Retry repeats that pick.
 
 ## Auto-download
 

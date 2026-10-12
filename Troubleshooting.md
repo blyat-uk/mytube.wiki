@@ -36,6 +36,14 @@ MyTube picks up renames among each channel's 30 most recent videos. A file you a
 </details>
 
 <details>
+<summary><b>Include subtitles is on, but a download has no subtitles</b></summary>
+
+- **The uploader added none.** MyTube only includes subtitles the uploader provided, never YouTube's automatic captions, and most videos have only those.
+- **Audio only:** subtitles need the MKV or MP4 container, so audio files never carry them.
+- **YouTube refused one:** rather than fail, MyTube downloaded the video without subtitles. Delete the file and download it again to try once more.
+</details>
+
+<details>
 <summary><b>A channel is struck through in the Subscriptions list</b></summary>
 
 YouTube terminated that account. MyTube stops checking it but keeps its videos. Remove it with the bin icon on its row, or leave it.
