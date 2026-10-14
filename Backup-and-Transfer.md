@@ -4,6 +4,7 @@ Write your whole library to one `.zip`, and read it back on this computer or ano
 |---|---|---|
 | Keeps computers in step on its own | ✅ | ❌ one-off |
 | Subscriptions, watched, hidden, hand-linked series | ✅ | ✅ |
+| Earlier titles of renamed videos, which keep a series together | ❌ each computer records its own | ✅ |
 | Settings (download folder, quality, player…) | ❌ | ✅ |
 | Cached thumbnails | ❌ | ✅ optional |
 | Downloaded video files | ❌ | ❌ |

@@ -72,7 +72,9 @@ All in the top row. When the window is narrow they fold into one **Filters** but
 
 MyTube spots multi-part uploads (`Part 2`, `Pt.3`, `Ep 4`, `Chapter IV`, `(5)`, `6/8`…) and, with **Group siblings** on, shows each series as **one card**. The card tells you how many parts there are and their total runtime. Click it to open the series. A series you are partway through is framed in **amber**.
 
-When a creator renames a follow-up so the titles no longer match, link the parts yourself:
+A part **renamed after upload** stays in its series. MyTube remembers every title a video has had and matches on all of them, so a creator retitling a part to something catchier does not split the card, and a later part uploaded under the new name joins it too. MyTube can only remember a title it has seen, so a part it first met under its new name (renamed before you subscribed, say) can still end up on its own.
+
+When a follow-up is uploaded under a title that shares nothing with the rest, or a rename slipped past, link the parts yourself:
 
 - <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+click cards to select them, then right-click → **Mark N videos as siblings**, or
 - drag one card onto another.
