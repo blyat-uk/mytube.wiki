@@ -81,9 +81,17 @@ When a follow-up is uploaded under a title that shares nothing with the rest, or
 
 **Unlink from siblings** in the right-click menu undoes it.
 
+Right-click a series card to act on the whole series:
+
+| Action | What it does |
+|---|---|
+| Download N parts | Downloads every part not on disk yet, watched and hidden ones included, oldest part first |
+| Hide from feed | Hides every part, and any part that joins the series later. If some parts are downloaded, MyTube asks whether to keep the files. |
+| Un-hide series | Brings the series back. A part you bring back, with the whole series or on its own, is never hidden again by it. |
+
 ## Downloading
 
-Click **Download** on a card. Five downloads run side by side (Settings → Downloads, 1 to 16). Cancelling also deletes the partial files. A failed download keeps them, so **Retry** carries on where it stopped.
+Click **Download** on a card. Five downloads run side by side (Settings → Downloads, 1 to 16), starting in the order you queued them. Cancelling also deletes the partial files. A failed download keeps them, so **Retry** carries on where it stopped.
 
 Settings → **Downloads → Quality** sets the default for every download:
 

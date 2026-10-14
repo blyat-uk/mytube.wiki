@@ -8,7 +8,7 @@ Your subscriptions and what you have watched, the same on every computer. **End-
 | ✅ Travels between computers | ➖ Stays on each computer |
 |---|---|
 | Subscriptions and memberships | Settings and downloaded files |
-| Watched and hidden videos | Auto-download choices |
+| Watched and hidden videos, and hidden series | Auto-download choices |
 | Series you linked by hand | Thumbnails (each computer fetches its own) |
 | Videos you added yourself | |
 
