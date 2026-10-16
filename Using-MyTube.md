@@ -4,6 +4,7 @@
 - [Search](#search)
 - [Series](#series)
 - [Downloading](#downloading)
+- [Your subscriptions](#your-subscriptions)
 - [Auto-download](#auto-download)
 - [Members-only videos](#members-only-videos)
 - [Tray and window](#tray-and-window)
@@ -117,9 +118,18 @@ A subtitle that YouTube will not hand over never stops the download: the video a
 
 **Download (custom)…** on a card's right-click menu shows the tracks that one video actually has and downloads exactly the one you pick, with subtitles and chapters as set in Settings. Retry repeats that pick.
 
+## Your subscriptions
+
+The **Add** dialog lists every channel you follow, each with its picture. Click a channel to open it:
+
+- **Its numbers:** videos, downloaded, watched and hidden, then total runtime, the latest upload, when you subscribed and when MyTube last checked it. Its @handle and subscriber count sit under its name.
+- **What you can do:** **Open on YouTube**, **Join members** ([members-only videos](#members-only-videos)), **Auto-download** ([below](#auto-download)) and **Remove**.
+
+**Filter channels** narrows a long list. Click the **Subscriptions** heading to fold the list away; MyTube remembers how you left it. Channel pictures arrive with MyTube's next check after you subscribe (or after updating to this version); until then a channel shows its initials.
+
 ## Auto-download
 
-Have MyTube download a channel's new videos as they arrive. In the **Add** dialog, under **Subscriptions**, click the auto-download arrow on the channel's row and choose:
+Have MyTube download a channel's new videos as they arrive. In the **Add** dialog, under **Subscriptions**, click the channel to open it, click **Auto-download** and choose:
 
 - **From now on:** each new upload, from this moment.
 - **Everything so far as well:** also the videos of that channel already in your feed. **Include watched** and **Include hidden** widen it, and a live count shows how many that is.
@@ -130,10 +140,10 @@ Each video is auto-downloaded **once**: delete the file and it does not come bac
 
 YouTube's feeds never list members-only uploads. MyTube reads them from the channel page instead, for channels where you say you are a member.
 
-1. In the **Add** dialog, under **Subscriptions**, click the ☆ on the channel's row. MyTube immediately reads in the channel's members-only videos.
+1. In the **Add** dialog, under **Subscriptions**, click the channel to open it and click **Join members**. MyTube immediately reads in the channel's members-only videos. A ★ beside the channel's name shows you are a member.
 2. Make sure you are [signed in](YouTube-Sign-In) with the account that has the membership. Listing them needs no sign-in, but downloading does.
 
-Ending a membership? Click the ★ again. Nothing is removed.
+Ending a membership? Open the channel and click **Member** again. Nothing is removed.
 
 ## Tray and window
 

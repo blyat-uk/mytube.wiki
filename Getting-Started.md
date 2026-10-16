@@ -31,9 +31,10 @@ Click **Add** (<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>N</kbd>) and paste any of the
 
 | You paste | You get |
 |---|---|
-| A channel URL, an `@handle`, or a `UC…` channel id | A subscription. Its 30 most recent videos are read in straight away. |
-| A video URL or id | That one video in your feed, without subscribing to its channel. |
-| A Shorts URL | Refused. MyTube does not do Shorts. |
+| A channel URL, an `@handle`, or a `UC…` channel id | **Subscribe**: a subscription. Its 30 most recent videos are read in straight away. |
+| A video URL or id | A preview of the video, then a choice: **Add** puts it in your feed without subscribing to its channel, **Download** adds it and downloads it, **Download (custom)…** lets you pick the quality first. |
+| A playlist URL | A preview of the playlist, with what is new and what you already have. **Add** puts its new videos in your feed as separate videos, **Download** also downloads every one not yet on disk, and **Show the parts** lets you untick some first. |
+| A Shorts URL, or a mix | Refused. MyTube does not do Shorts, and a mix is made up fresh for each viewer. |
 
 **Bring all your YouTube subscriptions at once:**
 

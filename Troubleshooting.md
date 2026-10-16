@@ -7,7 +7,7 @@ YouTube wants a signed-in download. Open Settings → **YouTube sign-in** and ma
 <details>
 <summary><b>Members-only videos don't show up, or won't download</b></summary>
 
-- **Not showing:** click the ☆ next to the channel in the **Add** dialog's **Subscriptions** list. YouTube's feeds never list members-only uploads, so MyTube only looks for them on channels you have marked.
+- **Not showing:** in the **Add** dialog's **Subscriptions** list, click the channel and then **Join members**. YouTube's feeds never list members-only uploads, so MyTube only looks for them on channels you have marked.
 - **Won't download:** the sign-in MyTube uses has to be the account that holds the membership. Pick that browser by name in Settings → YouTube sign-in, or use a cookies file from it.
 </details>
 
@@ -26,7 +26,7 @@ macOS 27 walls off browser data from other apps. Give MyTube **Full Disk Access*
 <details>
 <summary><b>Where are the Shorts?</b></summary>
 
-Not in MyTube, by design. They are left out of every feed, and the Add box refuses Shorts links.
+Not in MyTube, by design. They are left out of every feed, and the Add box refuses them, whether pasted as a Shorts link, as an ordinary video link, or inside a playlist.
 </details>
 
 <details>
@@ -46,7 +46,7 @@ MyTube picks up renames among each channel's 30 most recent videos. A file you a
 <details>
 <summary><b>A channel is struck through in the Subscriptions list</b></summary>
 
-YouTube terminated that account. MyTube stops checking it but keeps its videos. Remove it with the bin icon on its row, or leave it.
+YouTube terminated that account. MyTube stops checking it but keeps its videos. To remove it, click it and then **Remove**, or leave it.
 </details>
 
 <details>
