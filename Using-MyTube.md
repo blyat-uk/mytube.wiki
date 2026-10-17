@@ -24,7 +24,7 @@
 | Hide from feed | Gone from the feed, kept in the library. **Include hidden** brings it back. |
 | Delete | Only for videos you added by hand. A subscription's video would just come back on the next check, so those are hidden instead. |
 
-**Downloads** lists everything you have downloaded, most recent first, with play, cancel, retry and delete.
+**Downloads** lists everything you have downloaded, most recent first, with play, cancel, retry and delete. Every row also opens its video on YouTube.
 
 ## New videos
 
