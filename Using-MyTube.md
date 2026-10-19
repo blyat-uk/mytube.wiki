@@ -72,7 +72,7 @@ All in the top row. When the window is narrow they fold into one **Filters** but
 
 ## Series
 
-MyTube spots multi-part uploads (`Part 2`, `Pt.3`, `Ep 4`, `Chapter IV`, `(5)`, `6/8`…) and, with **Group siblings** on, shows each series as **one card**. The card tells you how many parts there are and their total runtime. Click it to open the series. A series you are partway through is framed in **amber**.
+MyTube spots multi-part uploads (`Part 2`, `Pt.3`, `Ep 4`, `Chapter IV`, `(5)`, `6/8`…) and, with **Group siblings** on, shows each series as **one card**, drawn as a small stack the way YouTube draws a playlist. The card tells you how many parts there are and their total runtime. Click it to open the series. A series you are partway through is framed in **amber**.
 
 A part **renamed after upload** stays in its series. MyTube remembers every title a video has had and matches on all of them, so a creator retitling a part to something catchier does not split the card, and a later part uploaded under the new name joins it too. MyTube can only remember a title it has seen, so a part it first met under its new name (renamed before you subscribed, say) can still end up on its own.
 
