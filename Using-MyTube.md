@@ -76,12 +76,20 @@ MyTube spots multi-part uploads (`Part 2`, `Pt.3`, `Ep 4`, `Chapter IV`, `(5)`, 
 
 A part **renamed after upload** stays in its series. MyTube remembers every title a video has had and matches on all of them, so a creator retitling a part to something catchier does not split the card, and a later part uploaded under the new name joins it too. MyTube can only remember a title it has seen, so a part it first met under its new name (renamed before you subscribed, say) can still end up on its own.
 
-When a follow-up is uploaded under a title that shares nothing with the rest, or a rename slipped past, link the parts yourself:
+Many creators now give every part a brand-new title and thumbnail, but still **list the other parts in the description** (`Part 1 https://youtu.be/…`, or a `Parts:` heading over a list of links). MyTube reads those links, and the parts they name join one card **whatever their titles say**. Any layout works, and a part that only names the one before it still joins the whole series. MyTube only links what it is sure of:
+
+- it links only videos of the same channel that are already in your library;
+- a link labelled as a plug (“my latest video”, “other series”, “recommended”) does not count;
+- a video that two different series both link to joins neither of them, and is left for you to place.
+
+New videos come with their description. MyTube fetches the descriptions of the videos you already have slowly in the background, one every 15 seconds or so, newest first, and backs off whenever YouTube asks it to, so older series join up over the first day or so of running.
+
+When a follow-up shares nothing with the rest, and its description does not link it either, link the parts yourself:
 
 - <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+click cards to select them, then right-click → **Mark N videos as siblings**, or
 - drag one card onto another.
 
-**Unlink from siblings** in the right-click menu undoes it.
+**Unlink from siblings** in the right-click menu takes a part off its card. A part you linked by hand goes back to wherever its title puts it. A part its description linked stays off for good: MyTube remembers, so no description or title puts it back (you can still mark it by hand), and if it was hidden along with its series it comes back.
 
 Right-click a series card to act on the whole series:
 
