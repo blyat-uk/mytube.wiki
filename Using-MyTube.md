@@ -20,7 +20,8 @@
 | Mark as watched / unwatched | Watched videos can be filtered out of the feed |
 | Download (custom)… | Pick the exact video and audio tracks for this one download |
 | Delete downloaded file | Frees the space. The video stays in your feed. |
-| Find siblings | Show every part of the series this video belongs to |
+| Find siblings | Show every part of the series this video belongs to. Not offered while **Group siblings** is on, since the series is already one card there. |
+| See all videos from *channel* | Show only that channel's videos. Clears the search and leaves an open series; your other filters stay as they are. |
 | Hide from feed | Gone from the feed, kept in the library. **Include hidden** brings it back. |
 | Delete | Only for videos you added by hand. A subscription's video would just come back on the next check, so those are hidden instead. |
 
@@ -89,6 +90,8 @@ Right-click a series card to act on the whole series:
 | Download N parts | Downloads every part not on disk yet, watched and hidden ones included, oldest part first |
 | Hide from feed | Hides every part, and any part that joins the series later. If some parts are downloaded, MyTube asks whether to keep the files. |
 | Un-hide series | Brings the series back. A part you bring back, with the whole series or on its own, is never hidden again by it. |
+
+The same **Hide series** (or **Un-hide series**) and **Download N parts** sit beside the series' name at the top while it is open.
 
 ## Downloading
 
@@ -167,6 +170,15 @@ On Linux the tray needs a StatusNotifierItem host: built into KDE, an extension 
 ## Text size
 
 Settings → **Appearance** → **Text size** makes the text bigger or smaller, from 80% to 200%. Only the text changes: icons, thumbnails and spacing stay as they are, so the window keeps its layout while the words get easier to read. Card titles also follow the card size (<kbd>Ctrl</kbd>+scroll), so the two combine. The size is kept per computer, since a laptop and a big monitor rarely want the same one; it is not part of an export or of sync.
+
+## Stats
+
+Settings → **Appearance** → **Show stats** adds a summary above your videos. It is off until you turn it on.
+
+- **Above the feed**, your uploads drawn as a wave: one bar per month, oldest on the left. Each bar is red for what you watched, green for what is downloaded and waiting, grey for what is left and hatched for what you hid. Point at a bar to see that month's numbers. Beside the wave are how many videos and series you have and their total runtime. Under it are the totals for each colour, and a pink badge counts the videos uploaded in the last week. The numbers follow the channels you picked and the search, not the **Show** filters, so hidden videos are always counted.
+- **Inside a series**, one band per part in upload order, as wide as the part is long and coloured from its thumbnail. A red line marks the parts you watched and a green line the downloaded ones. The next part to watch is ringed in amber. Underneath, how long you have watched and how much is left.
+
+Like the text size, it is kept per computer and is not part of an export.
 
 ## Staying up to date
 
