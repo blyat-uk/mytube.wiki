@@ -54,6 +54,7 @@ All in the top row. When the window is narrow they fold into one **Filters** but
 | **Group siblings** | Each series as one card (on by default) |
 | **Only groups** | Only series, no single videos (while grouped) |
 | **Continue watching** | Series you are partway through (while grouped) |
+| **Auto-downloading** | Series whose new parts download on their own (while grouped) |
 
 **Sort:** Newest first, Oldest first, By channel, Longest first, and Most parts first (while grouped).
 
@@ -96,10 +97,11 @@ Right-click a series card to act on the whole series:
 | Action | What it does |
 |---|---|
 | Download N parts | Downloads every part not on disk yet, watched and hidden ones included, oldest part first |
+| Auto-download new parts | Downloads each part that joins the series from now on, as soon as MyTube finds it. Parts already there are left alone (that is **Download N parts**). The card wears a green **Auto** tag; **Stop auto-downloading new parts** turns it off. |
 | Hide from feed | Hides every part, and any part that joins the series later. If some parts are downloaded, MyTube asks whether to keep the files. |
 | Un-hide series | Brings the series back. A part you bring back, with the whole series or on its own, is never hidden again by it. |
 
-The same **Hide series** (or **Un-hide series**) and **Download N parts** sit beside the series' name at the top while it is open.
+The same **Hide series** (or **Un-hide series**), **Auto-download** (or **Stop auto-download**) and **Download N parts** sit beside the series' name at the top while it is open.
 
 ## Downloading
 
@@ -146,6 +148,8 @@ Have MyTube download a channel's new videos as they arrive. In the **Add** dialo
 - **Everything so far as well:** also the videos of that channel already in your feed. **Include watched** and **Include hidden** widen it, and a live count shows how many that is.
 
 Each video is auto-downloaded **once**: delete the file and it does not come back. Turning auto-download off is immediate and deletes nothing.
+
+To follow just one series instead of a whole channel, right-click its card → **Auto-download new parts** ([Series](#series)). It is offered for channels you subscribe to, since those are the ones MyTube checks for new videos. It follows the series the way hiding one does, so a part with a new-style title still counts once it lands on the card; **Unlink from siblings** takes a part out of it. A part that arrives while the series is hidden is never downloaded, not even after you un-hide the series, and a video you add yourself from the **Add** box is left to you. Like channel auto-download it is per computer: it is not synced or exported. The **Auto-downloading** filter shows the series it is on for (with **Unwatched** on, only those with something left to watch).
 
 ## Members-only videos
 
