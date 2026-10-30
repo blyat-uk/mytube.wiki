@@ -56,7 +56,7 @@ All in the top row. When the window is narrow they fold into one **Filters** but
 | **Continue watching** | Series you are partway through (while grouped) |
 | **Auto-downloading** | Series whose new parts download on their own (while grouped) |
 
-**Sort:** Newest first, Oldest first, By channel, Longest first, and Most parts first (while grouped).
+**Sort:** Newest first, Oldest first, By channel, Longest first, and Most parts first (while grouped). While grouped, a series is dated by its newest part, even when a filter hides that part, so a new part brings its series back up the list.
 
 **Channels:** tick as many as you like, or hover one and click **Only** to see just that channel.
 
