@@ -44,7 +44,9 @@ Settings → **New videos**:
 
 ## Filters and sorting
 
-All in the top row. When the window is narrow they fold into one **Filters** button.
+Every filter is in **All filters**, at the right of the top row. It opens a panel over the right of the feed; changes apply as you make them, and **Clear** turns off everything that narrows the list (grouping and the order stay as they are). Press <kbd>Esc</kbd>, the ✕, or anywhere in the feed to close it.
+
+**Star** a filter (or a [saved view](#saved-views)) in that panel to keep it in the top row as well, so the ones you use are one click away. Unwatched, Group siblings and the sort start out starred. If the window is too narrow for all of them, the starred ones shrink to icons and then tuck back into All filters; a number on **All filters** counts any filter that is on but out of sight. Your stars are kept per computer.
 
 | Filter | Shows |
 |---|---|
@@ -52,13 +54,19 @@ All in the top row. When the window is narrow they fold into one **Filters** but
 | **Downloaded** | Only what is on disk |
 | **Include hidden** | Hidden videos too |
 | **Group siblings** | Each series as one card (on by default) |
-| **Only groups** | Only series, no single videos (while grouped) |
 | **Continue watching** | Series you are partway through (while grouped) |
 | **Auto-downloading** | Series whose new parts download on their own (while grouped) |
+| **Length** | Shows at least this long (1h, 2h, 5h, 10h) and, while grouped, with at least this many parts (2, 5, 10, 20). A series counts all its parts added up; a single video, its own length. **2+ parts** shows only series, which is what *Only groups* used to do. |
 
 **Sort:** Newest first, Oldest first, By channel, Longest first, and Most parts first (while grouped). While grouped, a series is dated by its newest part, even when a filter hides that part, so a new part brings its series back up the list.
 
-**Channels:** tick as many as you like, or hover one and click **Only** to see just that channel.
+**Channels:** every channel starts ticked. Untick one or two to see everything except them; a channel you subscribe to later is shown. Hover one and click **Only** to see just that channel, and tick **All channels** to see them all again.
+
+### Saved views
+
+A view is a set of filters with a name: the Show and Series switches, Length, Sort and Channels. Set the filters up, then **Save these filters as a view** at the top of All filters. Picking a view sets all of them at once, and it stays lit while the filters on screen are still its own. Change one and it goes dark; its **⋯** menu offers **Update to these filters**, **Rename** and **Delete view**.
+
+A view leaves the search box alone, unless you tick **Include the search** when saving it. Star a view to give it its own button in the top row. Views are kept per computer.
 
 ## Search
 
@@ -101,7 +109,7 @@ Right-click a series card to act on the whole series:
 | Hide from feed | Hides every part, and any part that joins the series later. If some parts are downloaded, MyTube asks whether to keep the files. |
 | Un-hide series | Brings the series back. A part you bring back, with the whole series or on its own, is never hidden again by it. |
 
-The same **Hide series** (or **Un-hide series**), **Auto-download** (or **Stop auto-download**) and **Download N parts** sit beside the series' name at the top while it is open.
+An open series gets a bar of its own under the top row, with its name, how many parts it has and how long they run, and the same **Hide series** (or **Un-hide series**), **Auto-download** (or **Stop auto-download**) and **Download N parts**. Click ✕, press <kbd>Esc</kbd>, or click **Subscriptions** to go back to the feed. Only the sort applies inside a series.
 
 ## Downloading
 
@@ -130,6 +138,8 @@ Settings → **Downloads → Also in the file**, just below Quality:
 A subtitle that YouTube will not hand over never stops the download: the video arrives without subtitles instead.
 
 **Download (custom)…** on a card's right-click menu shows the tracks that one video actually has and downloads exactly the one you pick, with subtitles and chapters as set in Settings. Retry repeats that pick.
+
+The **Downloads** tab has a search box of its own (<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> there). It looks through titles, channels and series names, with the same rules as the [search](#search) on Subscriptions. A download that is part of a series says so: which series, which part, and how many new parts have come out since that you have not downloaded. Click it to open that series, where **Download N parts** and **Auto-download** are right there.
 
 ## Your subscriptions
 
@@ -172,7 +182,7 @@ On Linux the tray needs a StatusNotifierItem host: built into KDE, an extension 
 
 | Keys | Does |
 |---|---|
-| <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> | Search |
+| <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> | Search (on the Downloads tab, its own search) |
 | <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>R</kbd> | Check for new videos now |
 | <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>N</kbd> | Add a channel or video |
 | <kbd>Ctrl</kbd>+scroll | Make the cards bigger or smaller (remembered) |
