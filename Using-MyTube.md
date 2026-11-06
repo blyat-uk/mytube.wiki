@@ -22,7 +22,7 @@
 | Delete downloaded file | Frees the space. The video stays in your feed. |
 | Find siblings | Show every part of the series this video belongs to. Not offered while **Group siblings** is on, since the series is already one card there. |
 | See all videos from *channel* | Show only that channel's videos. Clears the search and leaves an open series; your other filters stay as they are. |
-| Hide from feed | Gone from the feed, kept in the library. **Include hidden** brings it back. |
+| Hide from feed | Gone from the feed, kept in the library. **Include hidden** brings it back. A video on a card of its own takes its series with it: any part that joins it later is hidden too. Hiding one part of a series asks first whether to hide just that video or the whole series. |
 | Delete | Only for videos you added by hand. A subscription's video would just come back on the next check, so those are hidden instead. |
 
 **Downloads** lists everything you have downloaded, most recent first, with play, cancel, retry and delete. Every row also opens its video on YouTube.
