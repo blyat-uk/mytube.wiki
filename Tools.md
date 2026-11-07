@@ -10,13 +10,18 @@ Settings → **Tools** shows which copy of each is in use, its version and where
 
 ## Which copy is used
 
-| Tool | Preference | Why |
-|---|---|---|
-| yt-dlp | **MyTube's own copy** first, then the system's | It is the one that breaks when YouTube changes, and the only one MyTube can keep updated |
-| ffmpeg | **The system's** first, then MyTube's | It never goes stale against YouTube, and a second copy is ~350 MB |
-| deno | **The system's** first (2.3 or newer), then MyTube's | Same reason |
+**A copy already on your system always comes first**, and MyTube downloads its own only when it finds none it can use:
+
+| Tool | A system copy counts if |
+|---|---|
+| yt-dlp | It runs, and is **2025.11.12 or newer** (older ones lack an option MyTube needs) |
+| ffmpeg | It is there |
+| deno | It is **2.3 or newer** |
 
 "The system's" means anything on your `PATH`, plus the places a desktop launch tends to miss: Homebrew, `~/.deno/bin`, WinGet and scoop.
+
+> [!IMPORTANT]
+> **A yt-dlp you installed yourself is yours to keep current.** yt-dlp is the tool that breaks when YouTube changes, and MyTube does not update a copy it did not install. Update it the way you installed it: `brew upgrade yt-dlp`, `pip install -U yt-dlp`, or your package manager. If downloads start failing, that is the first thing to try; uninstalling it lets MyTube fetch and update its own instead.
 
 ## What gets downloaded
 
@@ -24,7 +29,7 @@ Only the tools MyTube cannot find, about **150 MB** in all, roughly **500 MB** u
 
 | Tool | Source |
 |---|---|
-| yt-dlp | yt-dlp's own standalone releases on GitHub |
+| yt-dlp | yt-dlp's own standalone releases on GitHub (on macOS the folder build, which starts in a fraction of a second where the single-file one took about 10 seconds every time) |
 | deno | deno's own releases on GitHub |
 | ffmpeg on Linux and Windows | [yt-dlp/FFmpeg-Builds](https://github.com/yt-dlp/FFmpeg-Builds) |
 | ffmpeg on macOS | [martin-riedl.de](https://ffmpeg.martin-riedl.de/) |
@@ -42,7 +47,7 @@ They go into your local data folder, which is never synced or roamed:
 
 ## Updates
 
-MyTube's own yt-dlp is checked for updates **once a day**. An update never interrupts a download: MyTube waits until none is running before swapping the file. Settings → Tools has **Check for updates** and the update channel:
+MyTube's own yt-dlp, while it is the one in use, is checked for updates **once a day**. An update never interrupts a download: MyTube waits until none is running before swapping it in. Settings → Tools has **Check for updates** and the update channel (with a yt-dlp of your own in use, the button is gone and these only apply to a copy MyTube may download later):
 
 - **Nightly** (default, recommended by yt-dlp): YouTube breaks things often, and the fixes reach nightly first.
 - **Stable**: the tagged releases.

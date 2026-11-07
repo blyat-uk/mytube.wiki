@@ -10,7 +10,7 @@ MyTube has **no telemetry, no analytics and no crash reporting**. It never write
 | `www.youtube.com` and YouTube's video servers | When you download | The download itself, through yt-dlp, **with your [YouTube sign-in](YouTube-Sign-In)**. Only this and reading a pasted playlist carry it. |
 | `i.ytimg.com` | When a video is new to your library, or shown in an **Add** preview | Its thumbnail, saved locally once it is in your library |
 | `yt3.googleusercontent.com` | When a channel you follow is checked and its picture is new or changed | The channel's picture, saved locally |
-| `github.com` | First launch, then once a day | Missing tools and yt-dlp updates. See [Tools](Tools). |
+| `github.com` | First launch, then once a day | Missing tools, and updates to the yt-dlp MyTube downloaded (never to one you installed). See [Tools](Tools). |
 | `registry.npmjs.org` or `github.com` | Only if your yt-dlp lacks it | yt-dlp fetches its YouTube challenge solver |
 | `ffmpeg.martin-riedl.de` | First launch, macOS only, if ffmpeg is missing | ffmpeg for macOS |
 | `api.github.com` | Once a day | Is there a newer MyTube? Turn it off in Settings → About. |

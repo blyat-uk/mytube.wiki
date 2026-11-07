@@ -5,6 +5,12 @@ YouTube wants a signed-in download. Open Settings → **YouTube sign-in** and ma
 </details>
 
 <details>
+<summary><b>Downloads stopped working, and I installed yt-dlp myself</b></summary>
+
+MyTube uses a yt-dlp you installed (Homebrew, pip, a package manager) as it is and never updates it, and an out-of-date yt-dlp is the usual reason YouTube downloads stop working. Update it the way you installed it: `brew upgrade yt-dlp`, `pip install -U yt-dlp`, or your package manager. Settings → **Tools** shows which yt-dlp is in use. See [Tools](Tools#which-copy-is-used).
+</details>
+
+<details>
 <summary><b>Members-only videos don't show up, or won't download</b></summary>
 
 - **Not showing:** in the **Add** dialog's **Subscriptions** list, click the channel and then **Join members**. YouTube's feeds never list members-only uploads, so MyTube only looks for them on channels you have marked.
