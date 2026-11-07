@@ -113,7 +113,7 @@ An open series gets a bar of its own under the top row, with its name, how many 
 
 ## Downloading
 
-Click **Download** on a card. Five downloads run side by side (Settings → Downloads, 1 to 16), starting in the order you queued them. Cancelling also deletes the partial files. A failed download keeps them, so **Retry** carries on where it stopped.
+Click **Download** on a card. Five downloads run side by side (Settings → Downloads, 1 to 16), starting in the order you queued them. Cancelling also deletes the partial files. A failed download keeps them, so **Retry** carries on where it stopped. If YouTube has changed the video since and they no longer fit it, MyTube deletes them and starts that download again from the beginning.
 
 Settings → **Downloads → Quality** sets the default for every download:
 
