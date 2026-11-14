@@ -17,7 +17,7 @@
 
 | Action | What it does |
 |---|---|
-| Mark as watched / unwatched | Watched videos can be filtered out of the feed |
+| Mark as watched / unwatched | Watched videos can be filtered out of the feed. Marking a downloaded video watched asks whether to delete its file, or just deletes it if you [turned that on](#after-watching). |
 | Download (custom)… | Pick the exact video and audio tracks for this one download |
 | Delete downloaded file | Frees the space. The video stays in your feed. |
 | Find siblings | Show every part of the series this video belongs to. Not offered while **Group siblings** is on, since the series is already one card there. |
@@ -81,7 +81,7 @@ A view leaves the search box alone, unless you tick **Include the search** when 
 
 ## Series
 
-MyTube spots multi-part uploads (`Part 2`, `Pt.3`, `Ep 4`, `Chapter IV`, `(5)`, `6/8`…) and, with **Group siblings** on, shows each series as **one card**, drawn as a small stack the way YouTube draws a playlist. The card tells you how many parts there are and their total runtime. Click it to open the series. A series you are partway through is framed in **amber**.
+MyTube spots multi-part uploads (`Part 2`, `Pt.3`, `Ep 4`, `Chapter IV`, `(5)`, `6/8`…) and, with **Group siblings** on, shows each series as **one card**, drawn as a small stack the way YouTube draws a playlist. The card tells you how many parts there are and their total runtime, on a panel over the right of its picture that slides away while you point at the picture. Prefer the picture whole? Settings → **Interface** → **Parts panel: Hidden** does the reverse: the panel stays out of the way and slides in while you point at the picture. Click a series card to open it. A series you are partway through is framed in **amber**.
 
 A part **renamed after upload** stays in its series. MyTube remembers every title a video has had and matches on all of them, so a creator retitling a part to something catchier does not split the card, and a later part uploaded under the new name joins it too. MyTube can only remember a title it has seen, so a part it first met under its new name (renamed before you subscribed, say) can still end up on its own.
 
@@ -141,6 +141,12 @@ A subtitle that YouTube will not hand over never stops the download: the video a
 
 The **Downloads** tab has a search box of its own (<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> there). It looks through titles, channels and series names, with the same rules as the [search](#search) on Subscriptions. A download that is part of a series says so: which series, which part, and how many new parts have come out since that you have not downloaded. Click it to open that series, where **Download N parts** and **Auto-download** are right there.
 
+### After watching
+
+Marking a downloaded video as watched, on Subscriptions or Downloads, asks whether to delete its file. To stop being asked, turn on Settings → **Interface** → **Delete the file when marked watched** (off by default): the file is then deleted straight away and a message says so. The video stays in your feed.
+
+Marking a video unwatched never deletes anything, and **Delete downloaded file** on the right-click menu still asks.
+
 ## Your subscriptions
 
 The **Add** dialog lists every channel you follow, each with its picture. Click a channel to open it:
@@ -191,11 +197,11 @@ On Linux the tray needs a StatusNotifierItem host: built into KDE, an extension 
 
 ## Text size
 
-Settings → **Appearance** → **Text size** makes the text bigger or smaller, from 80% to 200%. Only the text changes: icons, thumbnails and spacing stay as they are, so the window keeps its layout while the words get easier to read. Card titles also follow the card size (<kbd>Ctrl</kbd>+scroll), so the two combine. The size is kept per computer, since a laptop and a big monitor rarely want the same one; it is not part of an export or of sync.
+Settings → **Interface** → **Text size** makes the text bigger or smaller, from 80% to 200%. Only the text changes: icons, thumbnails and spacing stay as they are, so the window keeps its layout while the words get easier to read. Card titles also follow the card size (<kbd>Ctrl</kbd>+scroll), so the two combine. The size is kept per computer, since a laptop and a big monitor rarely want the same one.
 
 ## Stats
 
-Settings → **Appearance** → **Show stats** adds a summary above your videos. It is off until you turn it on.
+Settings → **Interface** → **Show stats** adds a summary above your videos. It is off until you turn it on.
 
 - **Above the feed**, your uploads drawn as a wave, oldest on the left. Each bar is a day, a week or longer, whatever lets your whole library fit, and a quiet stretch of half a year or more is cut out and marked with a break. Each bar is red for what you watched, green for what is downloaded and waiting, grey for what is left and hatched for what you hid. Point at a bar to see its numbers. Beside the wave are how many videos and series you have and their total runtime. Under it are the totals for each colour, and a pink badge counts the videos uploaded in the last week. The numbers follow the channels you picked and the search, not the **Show** filters, so hidden videos are always counted.
 - **Inside a series**, one band per part in upload order, as wide as the part is long and coloured from its thumbnail. A red line marks the parts you watched and a green line the downloaded ones. The next part to watch is ringed in amber. Underneath, how long you have watched and how much is left.
