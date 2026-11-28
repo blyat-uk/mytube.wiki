@@ -13,16 +13,30 @@
 
 ## The feed
 
-**Subscriptions** is every video from the channels you follow, newest first. Each card has one button: **Download**, then **Play** once the file is on disk. Right-click a card for the rest:
+**Subscriptions** is every video from the channels you follow, newest first. Click a card to do what it is ready for: **Download**, then **Play** once the file is on disk.
+
+Point at a card and four buttons take the place of its title, always in the same order. Point at one and it says what it does:
+
+| Button | What it does |
+|---|---|
+| Download · Play · Retry · Cancel | Whatever a click on the card does right now |
+| Watched | Marks it watched; **Unwatch** takes it back |
+| YouTube | Opens the video on YouTube |
+| Hide · Delete · Un-hide | **Hide** from the feed; **Delete** the downloaded file (or, for a video you added by hand, the video); **Un-hide** a hidden one. It turns red only when it can't be undone. |
+
+Deleting a file asks on the card itself: **Keep** or **Delete file**. Moving the pointer away, <kbd>Esc</kbd>, or a few seconds without an answer keeps the file.
+
+Right-click a card for everything. The menu starts with what you can do with the video, then where it can take you, then what removes it, with what can't be undone in red at the very bottom:
 
 | Action | What it does |
 |---|---|
-| Mark as watched / unwatched | Watched videos can be filtered out of the feed. Marking a downloaded video watched asks whether to delete its file, or just deletes it if you [turned that on](#after-watching). |
 | Download (custom)… | Pick the exact video and audio tracks for this one download |
-| Delete downloaded file | Frees the space. The video stays in your feed. |
-| Find siblings | Show every part of the series this video belongs to. Not offered while **Group siblings** is on, since the series is already one card there. |
+| Mark as watched / unwatched | Watched videos can be filtered out of the feed. Marking a downloaded video watched asks whether to delete its file, or just deletes it if you [turned that on](#after-watching). |
+| Open on YouTube | Opens the video in your browser |
 | See all videos from *channel* | Show only that channel's videos. Clears the search and leaves an open series; your other filters stay as they are. |
+| Find siblings | Show every part of the series this video belongs to. Not offered while **Group siblings** is on, since the series is already one card there. |
 | Hide from feed | Gone from the feed, kept in the library. **Include hidden** brings it back. A video on a card of its own takes its series with it: any part that joins it later is hidden too. Hiding one part of a series asks first whether to hide just that video or the whole series. |
+| Delete downloaded file | Frees the space. The video stays in your feed. |
 | Delete | Only for videos you added by hand. A subscription's video would just come back on the next check, so those are hidden instead. |
 
 **Downloads** lists everything you have downloaded, most recent first, with play, cancel, retry and delete. Every row also opens its video on YouTube.
@@ -143,7 +157,7 @@ The **Downloads** tab has a search box of its own (<kbd>Ctrl</kbd>/<kbd>⌘</kbd
 
 ### After watching
 
-Marking a downloaded video as watched, on Subscriptions or Downloads, asks whether to delete its file. To stop being asked, turn on Settings → **Interface** → **Delete the file when marked watched** (off by default): the file is then deleted straight away and a message says so. The video stays in your feed.
+Marking a downloaded video as watched asks whether to delete its file: on Subscriptions the card itself asks (**Keep** or **Delete file**), on Downloads a dialog does. With **Unwatched** on, the card waits for your answer before it leaves the feed. To stop being asked, turn on Settings → **Interface** → **Delete the file when marked watched** (off by default): the file is then deleted straight away and a message says so. The video stays in your feed.
 
 Marking a video unwatched never deletes anything, and **Delete downloaded file** on the right-click menu still asks.
 
