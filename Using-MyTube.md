@@ -80,7 +80,7 @@ Every filter is in **All filters**, at the right of the top row. It opens a pane
 
 A view is a set of filters with a name: the Show and Series switches, Length, Sort and Channels. Set the filters up, then **Save these filters as a view** at the top of All filters. Picking a view sets all of them at once, and it stays lit while the filters on screen are still its own. Change one and it goes dark; its **⋯** menu offers **Update to these filters**, **Rename** and **Delete view**.
 
-A view leaves the search box alone, unless you tick **Include the search** when saving it. Star a view to give it its own button in the top row. Views are kept per computer.
+A view leaves the search box alone, unless you tick **Include the search** when saving it. To give a view a search later, type it in the search box and pick **Update to these filters and search** from the view's **⋯** menu; updating with the box empty keeps the search the view already has. Star a view to give it its own button in the top row. Views are kept per computer.
 
 ## Search
 
