@@ -70,7 +70,7 @@ Every filter is in **All filters**, at the right of the top row. It opens a pane
 | **Group siblings** | Each series as one card (on by default) |
 | **Continue watching** | Series you are partway through (while grouped) |
 | **Auto-downloading** | Series whose new parts download on their own (while grouped) |
-| **Length** | Shows at least this long (1h, 2h, 5h, 10h) and, while grouped, with at least this many parts (2, 5, 10, 20). A series counts all its parts added up; a single video, its own length. **2+ parts** shows only series, which is what *Only groups* used to do. |
+| **Length** | Shows at least this long (a slider from 30m, then every hour up to 10h) and, while grouped, with at least this many parts (2, 5, 10, 20). A series counts all its parts added up; a single video, its own length. **2+ parts** shows only series, which is what *Only groups* used to do. |
 
 **Sort:** Newest first, Oldest first, By channel, Longest first, and Most parts first (while grouped). While grouped, a series is dated by its newest part, even when a filter hides that part, so a new part brings its series back up the list.
 
@@ -92,6 +92,7 @@ A view leaves the search box alone, unless you tick **Include the search** when 
 | `minecraft -hardcore` | `minecraft`, but not `hardcore` |
 | `"[4K]"` | That exact text, brackets and all |
 | `(part one\|finale)` | A regular expression (case-insensitive). Anything that is not a valid one is searched as plain text. |
+| `dQw4w9WgXcQ` | The video with that YouTube id (the part after `v=` in its link). The whole id, exactly as written. |
 
 ## Series
 
@@ -153,7 +154,7 @@ A subtitle that YouTube will not hand over never stops the download: the video a
 
 **Download (custom)…** on a card's right-click menu shows the tracks that one video actually has and downloads exactly the one you pick, with subtitles and chapters as set in Settings. Retry repeats that pick.
 
-The **Downloads** tab has a search box of its own (<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> there). It looks through titles, channels and series names, with the same rules as the [search](#search) on Subscriptions. A download that is part of a series says so: which series, which part, and how many new parts have come out since that you have not downloaded. Click it to open that series, where **Download N parts** and **Auto-download** are right there.
+The **Downloads** tab has a search box of its own (<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd> there). It looks through titles, channels, series names and video ids, with the same rules as the [search](#search) on Subscriptions. A download that is part of a series says so: which series, which part, and how many new parts have come out since that you have not downloaded. Click it to open that series, where **Download N parts** and **Auto-download** are right there.
 
 ### After watching
 
