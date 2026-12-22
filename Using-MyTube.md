@@ -113,6 +113,8 @@ When a follow-up shares nothing with the rest, and its description does not link
 - <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+click cards to select them, then right-click → **Mark N videos as siblings**, or
 - drag one card onto another.
 
+The cards can be from **different channels**, for a series that starts on one channel and carries on on another. They become one card naming both channels, and later parts from either channel join it, as does everything you do to the whole series. MyTube never joins two channels by itself.
+
 **Unlink from siblings** in the right-click menu takes a part off its card. A part you linked by hand goes back to wherever its title puts it. A part its description linked stays off for good: MyTube remembers, so no description or title puts it back (you can still mark it by hand), and if it was hidden along with its series it comes back.
 
 Right-click a series card to act on the whole series:
